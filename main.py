@@ -3,12 +3,12 @@ from trackers import Tracker
 
 def main():
   #Read video
-  video_frames =  read_video('/content/sample_data/input_video/che_v_ars_3.mp4')
+  video_frames =  read_video('/content/object_detection_model/input_video/che_v_ars_3.mp4')
   
   # Initialize tracker
   tracker = Tracker('/content/sample_data/models/best.pt')
 
-  tracks = tracker.get_object_tracks(video_frames, read_from_stub=True, stub_path='/content/sample_data/stubs/track_stubs.pkl')
+  tracks = tracker.get_object_tracks(video_frames, read_from_stub=True, stub_path='/content/object_detection_model/stubs/track_stubs.pkl')
 
   # Draw output 
   ## Draw object Tracks
